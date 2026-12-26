@@ -4,7 +4,7 @@
 
 # One-Line Recipe for the Perfect Grilled Cheese Sandwich
 
-> Spread 2 tsp mayo outside two thick sourdough slices, fill with 1 oz sharp cheddar and 1 oz Gruyere, cook over low heat 4 minutes per side, and cover the pan 1 minute after flipping to steam-melt.
+> Spread 2 tsp mayo outside two thick sourdough slices, sandwich 1 oz sharp cheddar and 1 oz Gruyere, cook over low heat 5 min, flip, cover 1 min to steam the core molten, then crisp uncovered 4 min.
 
 ## How to run
 
@@ -20,4 +20,4 @@ OUTPUT_DIR=./out python3 main.py
 
 ## Design note
 
-Every detail is concrete so a stranger can cook without guessing: thick sourdough bread, a 1:1 sharp cheddar and Gruyere blend (2 oz total), a measured thin mayo crust (2 tsp total), and low heat for 4 minutes per side. The single trick is covering the pan for 1 minute right after flipping, trapping brief steam to melt the center thoroughly while leaving the final 3 minutes uncovered to finish crisp.
+The sentence follows exact cooking order so a stranger can execute it straight through: spread 2 tsp mayo on the outside of thick sourdough, sandwich a 1:1 sharp cheddar and Gruyere blend (2 oz total), and cook over low heat for 5 minutes per side. The single trick sits right at the flip: cover for 1 minute to steam the core molten, then finish uncovered for 4 minutes to keep the crust crisp.

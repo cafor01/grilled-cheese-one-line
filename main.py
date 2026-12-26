@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Spread 2 tsp mayo outside two thick sourdough slices, fill with 1 oz sharp "
-    "cheddar and 1 oz Gruyere, cook over low heat 4 minutes per side, and cover "
-    "the pan 1 minute after flipping to steam-melt."
+    "Spread 2 tsp mayo outside two thick sourdough slices, sandwich 1 oz sharp "
+    "cheddar and 1 oz Gruyere, cook over low heat 5 min, flip, cover 1 min to "
+    "steam the core molten, then crisp uncovered 4 min."
 )
 
 
